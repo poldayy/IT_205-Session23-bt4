@@ -1,0 +1,11 @@
+===== BÁO CÁO HỌC TẬP RIKKEI ACADEMY =====
+Thời gian tạo báo cáo : 2026-06-17 10:33:15
+Tổng số sinh viên     : 3
+Số sinh viên đạt yêu cầu (ĐTB >= 5.0) : 2
+Số sinh viên cần cải thiện (ĐTB < 5.0): 1
+============================================
+
+CHI TIẾT TỪNG SINH VIÊN:
+  [SV001] Nguyễn Văn A | ĐTB: 8.17 - Giỏi
+  [SV002] Trần Thị B | ĐTB: 4.83 - Yếu
+  [SV003] Lê Văn C | ĐTB: 9.00 - Giỏi
